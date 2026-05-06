@@ -1,0 +1,6 @@
+St_id	Name	Course	City	Marks
+1	aaa	BBA	city1	45
+2	bbb	BA	city2	39
+3	ccc	BCA	city3	47
+4	ddd	BCom	city1	35
+5	eee	BA	city4	49
